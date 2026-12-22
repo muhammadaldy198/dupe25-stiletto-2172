@@ -2,7 +2,7 @@
 
 import os
 
-BODY = """30g Good Girl, inspired: 25% aromatics, heart-half, 8-hour wear in 2 sprays.
+BODY = """30g Good Girl dupe-strength: 25% aromatics, heart-half, 8-hour wear, 2 sprays.
 Cosmetic oils only, these notes only; each must pass its IFRA Cat 4 limit here. Use a 0.01g scale. Top: almond 0.75g, coffee 0.75g. Heart: tuberose 2.25g, jasmine sambac 1.50g. Base: tonka bean 0.75g, cacao 0.75g, vanilla 0.75g. Alcohol 22.50g. Total 30.00g.
 1. Weigh tonka, cacao, vanilla, coffee into the bottle, add 11g alcohol, roll 1 minute, rest 24 hours dark.
 2. Add tuberose, jasmine, almond, last 11.50g alcohol, roll clear. Heart last, so it stays bright over dark base.
